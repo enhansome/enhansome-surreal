@@ -54,7 +54,7 @@ Built something with SurrealDB? [Add it to the list](CONTRIBUTING.md).
 
 ## Start here
 
-* [SurrealDB](https://github.com/surrealdb/surrealdb) ⭐ 33,370 | 🐛 459 | 🌐 Rust | 📅 2026-11-17 - The database itself: source, releases, and issue tracker.
+* [SurrealDB](https://github.com/surrealdb/surrealdb) ⭐ 33,379 | 🐛 446 | 🌐 Rust | 📅 2026-11-17 - The database itself: source, releases, and issue tracker.
 * [Documentation](https://surrealdb.com/docs) - Installation, SurrealQL reference, SDK guides, and deployment.
 * [SurrealDB Cloud](https://surrealdb.com/cloud) - Managed SurrealDB instances, from a free tier upwards.
 * [Docker image](https://hub.docker.com/r/surrealdb/surrealdb) - The official container image.
@@ -63,7 +63,7 @@ Built something with SurrealDB? [Add it to the list](CONTRIBUTING.md).
 
 | Language                                                      | Repository                                                                                                  | Install                                       |
 | ------------------------------------------------------------- | ----------------------------------------------------------------------------------------------------------- | --------------------------------------------- |
-| [JavaScript](https://surrealdb.com/docs/reference/javascript) | [surrealdb.js](https://github.com/surrealdb/surrealdb.js) ⭐ 357 \| 🐛 16 \| 🌐 TypeScript \| 📅 2026-11-20  | `npm install surrealdb`                       |
+| [JavaScript](https://surrealdb.com/docs/reference/javascript) | [surrealdb.js](https://github.com/surrealdb/surrealdb.js) ⭐ 357 \| 🐛 17 \| 🌐 TypeScript \| 📅 2026-11-20  | `npm install surrealdb`                       |
 | [Python](https://surrealdb.com/docs/reference/python)         | [surrealdb.py](https://github.com/surrealdb/surrealdb.py) ⭐ 271 \| 🐛 15 \| 🌐 Python \| 📅 2026-11-23      | `pip install surrealdb`                       |
 | [Rust](https://surrealdb.com/docs/reference/rust)             | [surrealdb](https://crates.io/crates/surrealdb)                                                             | `cargo add surrealdb`                         |
 | [Go](https://surrealdb.com/docs/reference/golang)             | [surrealdb.go](https://github.com/surrealdb/surrealdb.go) ⭐ 319 \| 🐛 6 \| 🌐 Go \| 📅 2026-11-05           | `go get github.com/surrealdb/surrealdb.go/v2` |
@@ -92,7 +92,7 @@ Built something with SurrealDB? [Add it to the list](CONTRIBUTING.md).
 ### ORMs and query builders
 
 * [allographer](https://github.com/itsumura-h/nim-allographer) ⭐ 169 | 🐛 16 | 🌐 Nim | 📅 2026-04-04 - Query builder and schema builder for Nim with SurrealDB support.
-* [surrealdb\_extra](https://github.com/jakin010/surrealdb_extra) ⭐ 15 | 🐛 0 | 🌐 Rust | 📅 2026-11-28 - Query builder and ORM for Rust.
+* [surrealdb\_extra](https://github.com/jakin010/surrealdb_extra) ⭐ 15 | 🐛 0 | 🌐 Rust | 📅 2026-11-29 - Query builder and ORM for Rust.
 * [surrealdb-zod](https://github.com/ShadowWolf308/surrealdb-zod) ⭐ 5 | 🐛 0 | 🌐 TypeScript | 📅 2026-06-17 - Reusable Zod schemas for the JavaScript SDK.
 * [sqlalchemy-surrealdb](https://github.com/noctisynth/sqlalchemy-surrealdb) ⭐ 3 | 🐛 0 | 🌐 Python | 📅 2026-04-16 - SQLAlchemy dialect for SurrealDB.
 * [surrealdb-valibot](https://github.com/ShadowWolf308/surrealdb-valibot) ⭐ 2 | 🐛 1 | 🌐 TypeScript | 📅 2026-11-24 - Reusable Valibot schemas for the JavaScript SDK.
@@ -131,7 +131,7 @@ Built something with SurrealDB? [Add it to the list](CONTRIBUTING.md).
 ### Authentication
 
 * [Authorizer](https://github.com/authorizerdev/authorizer) ⭐ 2,126 | 🐛 42 | 🌐 Go | 📅 2026-11-27 - Open-source, self-hosted authentication server that can keep its data in SurrealDB and sign users in for SurrealDB record access.
-* [surreal-better-auth](https://github.com/oskar-gmerek/surreal-better-auth) ⭐ 79 | 🐛 5 | 🌐 TypeScript | 📅 2026-10-31 - SurrealDB adapter for Better Auth.
+* [surreal-better-auth](https://github.com/oskar-gmerek/surreal-better-auth) ⭐ 80 | 🐛 2 | 🌐 TypeScript | 📅 2026-11-29 - SurrealDB adapter for Better Auth.
 
 ### Frameworks and platforms
 
@@ -174,9 +174,9 @@ Built something with SurrealDB? [Add it to the list](CONTRIBUTING.md).
 
 ## Projects built on SurrealDB
 
-* [open-notebook](https://github.com/lfnovo/open-notebook) ⭐ 42,301 | 🐛 135 | 🌐 TypeScript | 📅 2026-11-18 - Open source alternative to NotebookLM.
-* [Podcasts to Knowledge](https://github.com/cocoindex-io/cocoindex/tree/main/examples/conversation_to_knowledge) ⭐ 11,945 | 🐛 110 | 🌐 Rust | 📅 2026-11-27 - Turn podcast and interview recordings into a knowledge graph with CocoIndex.
-* [Inite Brain](https://github.com/inite-ai/inite-brain-service) ⭐ 43 | 🐛 20 | 🌐 TypeScript | 📅 2026-11-28 - Memory layer for LLM agents: a bitemporal knowledge graph with hybrid vector, BM25, and multi-hop retrieval, served over MCP.
+* [open-notebook](https://github.com/lfnovo/open-notebook) ⭐ 42,335 | 🐛 127 | 🌐 TypeScript | 📅 2026-11-29 - Open source alternative to NotebookLM.
+* [Podcasts to Knowledge](https://github.com/cocoindex-io/cocoindex/tree/main/examples/conversation_to_knowledge) ⭐ 11,949 | 🐛 111 | 🌐 Rust | 📅 2026-11-27 - Turn podcast and interview recordings into a knowledge graph with CocoIndex.
+* [Inite Brain](https://github.com/inite-ai/inite-brain-service) ⭐ 43 | 🐛 24 | 🌐 TypeScript | 📅 2026-11-29 - Memory layer for LLM agents: a bitemporal knowledge graph with hybrid vector, BM25, and multi-hop retrieval, served over MCP.
 * [dead-reckoning](https://github.com/atwmarshall/dead-reckoning) ⭐ 34 | 🐛 3 | 🌐 Python | 📅 2026-09-14 - Navigate a Python codebase through a knowledge graph and resumable LangGraph agents.
 * [synapse](https://github.com/jawciu/synapse) ⭐ 16 | 🐛 1 | 🌐 Python | 📅 2026-10-22 - Turn written reflections into a knowledge graph and answer questions from it.
 * [taro](https://github.com/j-d0g/taro) ⭐ 10 | 🐛 0 | 🌐 Python | 📅 2026-10-29 - Agentic search harness: a LangGraph ReAct agent with vector, BM25, graph, and hybrid search tools.
@@ -282,4 +282,4 @@ From the [SurrealDB YouTube channel](https://www.youtube.com/@SurrealDB):
 
 ***
 
-> _Enhansomed by [enhansome](https://github.com/enhansome) on 2026-11-28._
+> _Enhansomed by [enhansome](https://github.com/enhansome) on 2026-11-29._
