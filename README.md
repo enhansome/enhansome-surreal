@@ -54,7 +54,7 @@ Built something with SurrealDB? [Add it to the list](CONTRIBUTING.md).
 
 ## Start here
 
-* [SurrealDB](https://github.com/surrealdb/surrealdb) ⭐ 33,379 | 🐛 446 | 🌐 Rust | 📅 2026-11-17 - The database itself: source, releases, and issue tracker.
+* [SurrealDB](https://github.com/surrealdb/surrealdb) ⭐ 33,382 | 🐛 447 | 🌐 Rust | 📅 2026-11-17 - The database itself: source, releases, and issue tracker.
 * [Documentation](https://surrealdb.com/docs) - Installation, SurrealQL reference, SDK guides, and deployment.
 * [SurrealDB Cloud](https://surrealdb.com/cloud) - Managed SurrealDB instances, from a free tier upwards.
 * [Docker image](https://hub.docker.com/r/surrealdb/surrealdb) - The official container image.
@@ -63,14 +63,14 @@ Built something with SurrealDB? [Add it to the list](CONTRIBUTING.md).
 
 | Language                                                      | Repository                                                                                                  | Install                                       |
 | ------------------------------------------------------------- | ----------------------------------------------------------------------------------------------------------- | --------------------------------------------- |
-| [JavaScript](https://surrealdb.com/docs/reference/javascript) | [surrealdb.js](https://github.com/surrealdb/surrealdb.js) ⭐ 357 \| 🐛 17 \| 🌐 TypeScript \| 📅 2026-11-20  | `npm install surrealdb`                       |
-| [Python](https://surrealdb.com/docs/reference/python)         | [surrealdb.py](https://github.com/surrealdb/surrealdb.py) ⭐ 271 \| 🐛 15 \| 🌐 Python \| 📅 2026-11-23      | `pip install surrealdb`                       |
+| [JavaScript](https://surrealdb.com/docs/reference/javascript) | [surrealdb.js](https://github.com/surrealdb/surrealdb.js) ⭐ 357 \| 🐛 21 \| 🌐 TypeScript \| 📅 2026-12-01  | `npm install surrealdb`                       |
+| [Python](https://surrealdb.com/docs/reference/python)         | [surrealdb.py](https://github.com/surrealdb/surrealdb.py) ⭐ 271 \| 🐛 15 \| 🌐 Python \| 📅 2026-11-30      | `pip install surrealdb`                       |
 | [Rust](https://surrealdb.com/docs/reference/rust)             | [surrealdb](https://crates.io/crates/surrealdb)                                                             | `cargo add surrealdb`                         |
-| [Go](https://surrealdb.com/docs/reference/golang)             | [surrealdb.go](https://github.com/surrealdb/surrealdb.go) ⭐ 319 \| 🐛 6 \| 🌐 Go \| 📅 2026-11-05           | `go get github.com/surrealdb/surrealdb.go/v2` |
-| [Java](https://surrealdb.com/docs/reference/java)             | [surrealdb.java](https://github.com/surrealdb/surrealdb.java) ⭐ 90 \| 🐛 2 \| 🌐 Java \| 📅 2026-11-25      | `com.surrealdb:surrealdb`                     |
+| [Go](https://surrealdb.com/docs/reference/golang)             | [surrealdb.go](https://github.com/surrealdb/surrealdb.go) ⭐ 319 \| 🐛 7 \| 🌐 Go \| 📅 2026-12-01           | `go get github.com/surrealdb/surrealdb.go/v2` |
+| [Java](https://surrealdb.com/docs/reference/java)             | [surrealdb.java](https://github.com/surrealdb/surrealdb.java) ⭐ 90 \| 🐛 3 \| 🌐 Java \| 📅 2026-12-01      | `com.surrealdb:surrealdb`                     |
 | [Kotlin](https://surrealdb.com/docs/reference/kotlin)         | [surrealdb.kotlin](https://github.com/surrealdb/surrealdb.kotlin) ⭐ 4 \| 🐛 2 \| 🌐 Kotlin \| 📅 2026-09-07 | `com.surrealdb:kotlin`                        |
-| [.NET](https://surrealdb.com/docs/reference/dotnet)           | [surrealdb.net](https://github.com/surrealdb/surrealdb.net) ⭐ 136 \| 🐛 21 \| 🌐 C# \| 📅 2026-11-20        | `dotnet add package SurrealDb.Net`            |
-| [PHP](https://surrealdb.com/docs/reference/php)               | [surrealdb.php](https://github.com/surrealdb/surrealdb.php) ⭐ 68 \| 🐛 1 \| 🌐 PHP \| 📅 2026-11-18         | `composer require surrealdb/surrealdb.php`    |
+| [.NET](https://surrealdb.com/docs/reference/dotnet)           | [surrealdb.net](https://github.com/surrealdb/surrealdb.net) ⭐ 136 \| 🐛 22 \| 🌐 C# \| 📅 2026-12-01        | `dotnet add package SurrealDb.Net`            |
+| [PHP](https://surrealdb.com/docs/reference/php)               | [surrealdb.php](https://github.com/surrealdb/surrealdb.php) ⭐ 68 \| 🐛 2 \| 🌐 PHP \| 📅 2026-12-01         | `composer require surrealdb/surrealdb.php`    |
 | [Swift](https://surrealdb.com/docs/reference/swift)           | [surrealdb.swift](https://github.com/surrealdb/surrealdb.swift) ⭐ 9 \| 🐛 2 \| 🌐 Swift \| 📅 2026-10-30    | Swift Package Manager                         |
 | C                                                             | [surrealdb.c](https://github.com/surrealdb/surrealdb.c) ⭐ 24 \| 🐛 20 \| 🌐 C \| 📅 2026-10-29              | Build from source                             |
 
@@ -78,7 +78,7 @@ Built something with SurrealDB? [Add it to the list](CONTRIBUTING.md).
 
 ### Management interfaces
 
-* [SurrealDB Studio](https://github.com/surrealdb/surrealist) ⭐ 1,305 | 🐛 48 | 🌐 TypeScript | 📅 2026-11-25 - Official query editor, schema designer, and database explorer, formerly called Surrealist.
+* [SurrealDB Studio](https://github.com/surrealdb/surrealist) ⭐ 1,306 | 🐛 49 | 🌐 TypeScript | 📅 2026-11-25 - Official query editor, schema designer, and database explorer, formerly called Surrealist.
 * [Mongrel](https://www.visorcraft.com/mongrel) - Desktop workbench for SurrealDB 3.2 and later, with a SurrealQL editor, document and graph browsing, schema tools, and native archives.
 
 ### Schema and code generation
@@ -125,12 +125,12 @@ Built something with SurrealDB? [Add it to the list](CONTRIBUTING.md).
 
 * [SurrealDB MCP Server](https://github.com/nsxdavid/surrealdb-mcp-server) ⭐ 39 | 🐛 5 | 🌐 JavaScript | 📅 2025-07-15 - Model Context Protocol server that lets AI assistants query and change a SurrealDB database.
 * [langchain-surrealdb](https://github.com/surrealdb/langchain-surrealdb) ⭐ 32 | 🐛 2 | 🌐 Python | 📅 2026-03-16 - Official LangChain integration for vector search and graph queries.
-* [Agent skills](https://github.com/surrealdb/agent-skills) ⭐ 29 | 🐛 0 | 📅 2026-11-24 - Official skills that teach coding agents SurrealQL and Agent Memory. [Documentation](https://surrealdb.com/docs/build/ai-agents/agent-skills).
+* [Agent skills](https://github.com/surrealdb/agent-skills) ⭐ 29 | 🐛 1 | 📅 2026-12-01 - Official skills that teach coding agents SurrealQL and Agent Memory. [Documentation](https://surrealdb.com/docs/build/ai-agents/agent-skills).
 * [langchain.js](https://github.com/surrealdb/langchain.js) ⭐ 1 | 🐛 0 | 🌐 TypeScript | 📅 2026-09-10 - Official LangGraph.js adapter for SurrealDB and Agent Memory.
 
 ### Authentication
 
-* [Authorizer](https://github.com/authorizerdev/authorizer) ⭐ 2,126 | 🐛 42 | 🌐 Go | 📅 2026-11-27 - Open-source, self-hosted authentication server that can keep its data in SurrealDB and sign users in for SurrealDB record access.
+* [Authorizer](https://github.com/authorizerdev/authorizer) ⭐ 2,126 | 🐛 54 | 🌐 Go | 📅 2026-11-30 - Open-source, self-hosted authentication server that can keep its data in SurrealDB and sign users in for SurrealDB record access.
 * [surreal-better-auth](https://github.com/oskar-gmerek/surreal-better-auth) ⭐ 80 | 🐛 2 | 🌐 TypeScript | 📅 2026-11-29 - SurrealDB adapter for Better Auth.
 
 ### Frameworks and platforms
@@ -174,9 +174,9 @@ Built something with SurrealDB? [Add it to the list](CONTRIBUTING.md).
 
 ## Projects built on SurrealDB
 
-* [open-notebook](https://github.com/lfnovo/open-notebook) ⭐ 42,335 | 🐛 127 | 🌐 TypeScript | 📅 2026-11-29 - Open source alternative to NotebookLM.
-* [Podcasts to Knowledge](https://github.com/cocoindex-io/cocoindex/tree/main/examples/conversation_to_knowledge) ⭐ 11,949 | 🐛 111 | 🌐 Rust | 📅 2026-11-27 - Turn podcast and interview recordings into a knowledge graph with CocoIndex.
-* [Inite Brain](https://github.com/inite-ai/inite-brain-service) ⭐ 43 | 🐛 24 | 🌐 TypeScript | 📅 2026-11-29 - Memory layer for LLM agents: a bitemporal knowledge graph with hybrid vector, BM25, and multi-hop retrieval, served over MCP.
+* [open-notebook](https://github.com/lfnovo/open-notebook) ⭐ 42,360 | 🐛 137 | 🌐 TypeScript | 📅 2026-11-29 - Open source alternative to NotebookLM.
+* [Podcasts to Knowledge](https://github.com/cocoindex-io/cocoindex/tree/main/examples/conversation_to_knowledge) ⭐ 11,954 | 🐛 113 | 🌐 Rust | 📅 2026-11-30 - Turn podcast and interview recordings into a knowledge graph with CocoIndex.
+* [Inite Brain](https://github.com/inite-ai/inite-brain-service) ⭐ 43 | 🐛 17 | 🌐 TypeScript | 📅 2026-11-30 - Memory layer for LLM agents: a bitemporal knowledge graph with hybrid vector, BM25, and multi-hop retrieval, served over MCP.
 * [dead-reckoning](https://github.com/atwmarshall/dead-reckoning) ⭐ 34 | 🐛 3 | 🌐 Python | 📅 2026-09-14 - Navigate a Python codebase through a knowledge graph and resumable LangGraph agents.
 * [synapse](https://github.com/jawciu/synapse) ⭐ 16 | 🐛 1 | 🌐 Python | 📅 2026-10-22 - Turn written reflections into a knowledge graph and answer questions from it.
 * [taro](https://github.com/j-d0g/taro) ⭐ 10 | 🐛 0 | 🌐 Python | 📅 2026-10-29 - Agentic search harness: a LangGraph ReAct agent with vector, BM25, graph, and hybrid search tools.
@@ -282,4 +282,4 @@ From the [SurrealDB YouTube channel](https://www.youtube.com/@SurrealDB):
 
 ***
 
-> _Enhansomed by [enhansome](https://github.com/enhansome) on 2026-11-29._
+> _Enhansomed by [enhansome](https://github.com/enhansome) on 2026-12-01._
